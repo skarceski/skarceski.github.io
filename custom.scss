@@ -1,0 +1,371 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600&display=swap');
+
+$body-bg: #F7F5F0;
+$body-color: #292929;
+$link-color: #43564A;
+$navbar-bg: #F7F5F0;
+$navbar-fg: #292929;
+$navbar-hl: #43564A;
+
+$font-family-sans-serif: "Source Sans 3", sans-serif;
+$headings-font-family: "Libre Baskerville", Georgia, serif;
+$headings-font-weight: 400;
+$font-size-base: 1.1rem;
+
+/*-- scss:rules --*/
+
+body {
+  line-height: 1.75;
+}
+
+.navbar {
+  border-bottom: 1px solid #DDD8CE;
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+  box-shadow: none;
+}
+
+.navbar-title {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.nav-link {
+  font-size: 1rem;
+}
+
+main {
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.035em;
+}
+
+h2 {
+  font-size: 1.6rem;
+  border-bottom: 1px solid #DDD8CE;
+  padding-bottom: 0.75rem;
+  margin-top: 2.5rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.nav-footer {
+  border-top: 1px solid #DDD8CE;
+  background-color: #F7F5F0;
+  font-size: 0.85rem;
+  color: #77746D;
+}
+
+.home-intro {
+  align-items: center;
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.home-intro h1 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin-bottom: 0.75rem;
+}
+
+.subtitle {
+  color: #43564A;
+  font-size: 1.1rem;
+  letter-spacing: 0.025em;
+}
+
+.home-intro p {
+  max-width: 650px;
+}
+
+.portrait-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 5;
+  background-color: #E5E1D8;
+  color: #77746D;
+  font-size: 0.9rem;
+}
+
+.home-intro img {
+  width: 100%;
+  height: auto;
+}
+
+.navbar > .container-fluid {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.home-name {
+  display: block;
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.home-intro {
+  padding-top: 1rem;
+  padding-bottom: 1.5rem;
+}
+
+.home-intro {
+  align-items: start;
+}
+
+.home-intro img.portrait {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  margin-left: auto;
+}
+
+.home-intro figure {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .home-intro img.portrait {
+    margin-left: 0;
+  }
+}
+
+body {
+  line-height: 1.6;
+}
+
+.navbar {
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.home-intro p {
+  margin-bottom: 1.1rem;
+}
+
+.research-interests h3 {
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+
+main a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.profile-links {
+  max-width: 280px;
+  margin: 1.5rem 0 0 auto;
+  font-size: 0.95rem;
+}
+
+.profile-links p {
+  margin: 0;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #DDD8CE;
+}
+
+.profile-links a {
+  display: block;
+  text-decoration: none;
+  color: #43564A;
+}
+
+.profile-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .profile-links {
+    margin-left: 0;
+  }
+}
+
+.publication {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 1.5rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid #DDD8CE;
+}
+
+.pub-year {
+  font-size: 0.95rem;
+  color: #77746D;
+}
+
+.pub-details p {
+  margin-bottom: 0.3rem;
+}
+
+.pub-title {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-weight: 400;
+  font-size: 1.05rem;
+}
+
+a.pub-title {
+  color: #43564A;
+  text-decoration: none;
+}
+
+a.pub-title:hover {
+  text-decoration: underline;
+}
+
+.pub-details strong {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .publication {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
+
+.course {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #DDD8CE;
+}
+
+.course h3 {
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+  font-weight: 400;
+}
+
+.course p {
+  margin-bottom: 0;
+  color: #77746D;
+  font-size: 0.95rem;
+}
+
+.cv-download {
+  display: inline-block;
+  border: 1px solid #43564A;
+  padding: 0.6rem 1.2rem;
+  color: #43564A;
+  text-decoration: none;
+}
+
+.cv-download:hover {
+  background-color: #43564A;
+  color: #F7F5F0;
+  text-decoration: none;
+}
+
+.cv-updated {
+  font-size: 0.9rem;
+  color: #77746D;
+}
+
+iframe {
+  border: 1px solid #DDD8CE;
+}
+
+main.content {
+  width: 100%;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  main.content {
+    margin-top: 1rem;
+    padding: 0;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .home-intro {
+    padding-top: 0.5rem;
+    padding-bottom: 1rem;
+  }
+
+  .home-name,
+  .home-intro h1 {
+    font-size: 1.8rem;
+  }
+
+  .navbar {
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+  }
+}
+
+.home-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "heading photo"
+    "bio photo"
+    "bio links";
+  column-gap: 2rem;
+  row-gap: 0;
+  align-items: start;
+}
+
+.home-heading {
+  grid-area: heading;
+}
+
+.home-photo {
+  grid-area: photo;
+}
+
+.home-bio {
+  grid-area: bio;
+}
+
+.home-intro .profile-links {
+  grid-area: links;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .home-intro {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas:
+      "heading"
+      "photo"
+      "bio"
+      "links";
+    row-gap: 1rem;
+  }
+
+  .home-intro img.portrait {
+    max-width: 200px;
+    margin: 0;
+  }
+
+  .home-intro .profile-links {
+    max-width: none;
+    margin: 0;
+  }
+}

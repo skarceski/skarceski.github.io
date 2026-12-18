@@ -1,0 +1,85 @@
+---
+title: "Teaching"
+---
+
+My teaching focuses on public policy, political sociology, sociological theory, and social science research methods.
+
+## Colby College
+
+::: {.course}
+### Introduction to Policy Analysis
+
+Fall 2024, 2025, 2026
+:::
+
+::: {.course}
+### Tax Policy and Society
+
+Spring 2025, 2026
+:::
+
+::: {.course}
+### Public Opinion and Policy
+
+Spring 2025, 2026
+:::
+
+## University of Washington
+
+::: {.course}
+### Political Sociology
+
+2019–2022
+:::
+
+::: {.course}
+### Sociology in Practice
+
+2018–2023
+:::
+
+::: {.course}
+### Sociology Honors Program
+
+2021–2024
+:::
+
+::: {.course}
+### Sociological Theory
+
+2019, 2022
+:::
+
+::: {.course}
+### Civic Internship Practicum
+
+2017
+:::
+
+::: {.course}
+### Environment, Climate, and Society
+
+2022
+:::
+
+::: {.course}
+### Law and Society
+
+2018
+:::
+
+::: {.course}
+### Survey of Sociology
+
+2017
+:::
+
+## Teaching awards
+
+- Outstanding Graduate Student Instructor, University of Washington (2023–2024)
+- Honors Excellence in Teaching Award, University of Washington (2022–2023)
+- Outstanding Graduate Student Instructor, University of Washington (2020–2021)
+
+## Undergraduate research and mentoring
+
+In addition to my classroom teaching, I have supervised undergraduate research assistants, advised independent research projects and honors theses, and served as an honors thesis reader.

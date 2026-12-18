@@ -1,0 +1,88 @@
+---
+title: ""
+page-layout: full
+---
+
+:::: {.home-intro}
+
+::: {.home-heading}
+
+[Steven M. Karceski]{.home-name}
+
+[Political Sociology · Public Opinion · Public Policy]{.subtitle}
+
+:::
+
+::: {.home-photo}
+
+![](images/portrait.jpg){.portrait fig-alt="Portrait of Steven M. Karceski"}
+
+:::
+
+::: {.home-bio}
+
+I am a Postdoctoral Fellow of Public Policy in the Department of Sociology at Colby College. I am also a research affiliate at the Institute for Futures Studies in Stockholm, Sweden, and with the Chapman University Survey of American Fears. I received my PhD in Sociology from the University of Washington, where I also completed a concentration in social statistics.
+
+My research is broadly concerned with the relationship between politics, public opinion, and public policy. Much of my work focuses on the political economy of taxation, public attitudes toward taxation and redistribution, and the politics of climate change. My other research examines Americans' perceptions of corruption, the nature of the political center in American politics, and public evaluations of government institutions and their actions.
+
+Methodologically, my research draws on survey data, survey experiments, and comparative historical analysis. I also have an interest in survey methodology and the implications of emerging technologies for public opinion research.
+
+:::
+
+::: {.profile-links}
+
+[Email](mailto:skarcesk@colby.edu)
+
+[Google Scholar](https://scholar.google.com/citations?user=Iuq3PeUAAAAJ&hl=en)
+
+[ORCID](https://orcid.org/0000-0002-7997-2456)
+
+[Colby College](https://www.colby.edu/people/people-directory/steven-karceski/)
+
+[Institute for Futures Studies](https://www.iffs.se/en/research/affiliated-researchers/steven-karceski/)
+
+[GitHub](https://github.com/skarceski)
+
+[Curriculum Vitae](cv.qmd)
+
+:::
+
+::::
+
+## Research interests
+
+:::: {.grid .research-interests}
+
+::: {.g-col-12 .g-col-md-6}
+
+### Fiscal sociology and political economy
+
+The politics of taxation, redistribution, public finance, and the welfare state.
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Political sociology and public opinion
+
+Political attitudes, perceptions of corruption, citizenship, and the political center.
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Environmental sociology and climate politics
+
+The political economy of climate policy, carbon taxation, and public support for environmental policies.
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+
+### Survey methodology
+
+Survey experiments, public opinion measurement, and the implications of artificial intelligence for survey research.
+
+:::
+
+::::

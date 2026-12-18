@@ -1,0 +1,323 @@
+---
+title: "Steven M. Karceski"
+subtitle: "Curriculum Vitae"
+format:
+  html:
+    toc: true
+    toc-title: "Contents"
+    format-links: false
+  typst:
+    papersize: us-letter
+    fontsize: 11pt
+    mainfont: "Libertinus Serif"
+    margin:
+      x: 0.85in
+      y: 0.75in
+    number-sections: false
+    include-in-header:
+      text: |
+        #set par(justify: false, leading: 0.65em)
+        #set heading(numbering: none)
+        #show heading.where(level: 1): set text(size: 14pt)
+        #show heading.where(level: 2): set text(size: 12pt)
+        #set page(numbering: "1")
+---
+
+Department of Sociology, Colby College
+
+[skarcesk@colby.edu](mailto:skarcesk@colby.edu)
+
+::: {.content-visible when-format="html"}
+[Download CV (PDF)](cv.pdf){.cv-download}
+:::
+
+## Academic appointments
+
+**2024–2028** — Postdoctoral Fellow of Public Policy, Department of Sociology, Colby College
+
+## Education
+
+**PhD in Sociology**, University of Washington, Seattle
+
+- Committee: Edgar Kiser (chair), Sarah Quinn, Steven Pfaff, and Daniel Bessner (GSR)
+- Dissertation: *Searching for the Center: An Investigation into the Meaning of the Political Center in American Politics*
+- Concentration in Social Statistics, Center for Statistics and the Social Sciences
+
+**MA in Sociology**, University of Washington, Seattle
+
+- Committee: Edgar Kiser (chair) and Steven Pfaff
+
+**BA in Business and Economics**, North Park University, Chicago
+
+## Other positions
+
+**2025–Present** — Research Affiliate, Chapman University Survey of American Fears
+
+**2024–Present** — Research Affiliate, Institute for Futures Studies, Stockholm, Sweden
+
+**2023–2024** — Research Assistant for Kyle Crowder, University of Washington, on residential mobility within the Seattle and King County housing authorities.
+
+**2021–2024** — Consultant, Center for Social Science and Computational Research, University of Washington
+
+**2022** — Virtual Mentor (R programming instructor), CAMI Health/Public Health Institute CaSE Fellows Program
+
+## Research interests
+
+Public opinion, tax policy, good government, environmental politics, political economy
+
+## Publications
+
+**Forthcoming.** "Indirect Taxation, the Welfare State, and the Political Economy of Carbon Taxation." In *Research Agenda for the Political Sociology of Welfare*, edited by Maureen Eger. Edward Elgar.
+
+**2026.** "The Political Culture of Taxation" (with Steven Pfaff). *Political Science Quarterly*.
+
+**2025.** "Disinformation Claims and Public Opinion: Evidence from a Survey Experiment in Georgia" (with Yuan Hsiao and Scott Radnitz). *Journal of Elections, Public Opinion & Parties*.
+
+**2022.** "Efforts to Tax Carbon in Washington State." *PLOS Climate*.
+
+**2021.** "Taxation and the Quality of Government" (with Edgar Kiser). In *The Oxford Handbook of Quality of Government*, edited by B. Rothstein. Oxford University Press.
+
+**2020.** "Did TV Ads Funded by Fossil Fuel Industry Defeat the Washington Carbon Tax?" (with Nives Dolšak, Aseem Prakash, and Travis N. Ridout). *Climatic Change* 158(3): 301–307.
+
+**2020.** "Is There a Limit to the Size of the State? The Scope Conditions of Wagner's Law" (with Edgar Kiser). *Journal of Institutional Economics* 16(2): 217–232.
+
+**2018.** "Emerging Trends in the Political Economy of Taxation" (with Edgar Kiser). *Emerging Trends in the Social and Behavioral Sciences*, 1–13.
+
+**2017.** "Political Economy of Taxation" (with Edgar Kiser). *Annual Review of Political Science* 20(1): 75–92.
+
+**2017.** "The Effects of Air Pollution on Individual Psychological Distress" (with Victoria Sass, Nicole Kravitz-Wirtz, Anjum Hajat, Kyle Crowder, and David Takeuchi). *Health & Place* 48: 72–79.
+
+## Work in progress
+
+### Environmental sociology and climate politics
+
+"Comparing and Explaining the Popularity of 99 Climate Policies." With Pontus Strimling, Malcolm Fairbrother, and Kimmo Eriksson.
+
+"Fair, Effective, and Affordable: A Recipe for Globally Popular Climate Policy." With Pontus Strimling, Malcolm Fairbrother, and Kimmo Eriksson.
+
+### Fiscal sociology
+
+"The Principle-Policy Gap and Progressive Taxation in the U.S."
+
+"Mobility and State-Level Taxation." With Nicholas Jacobs.
+
+### Political sociology
+
+"Fear of Corruption in the United States." With Steven Pfaff.
+
+"How Graduated Citizenship and Situational Determinants Shape the American Public's Evaluations of ICE Encounters." With Luis Tenorio and Pauline White-Meeusen.
+
+"Mapping the Political Center."
+
+### Survey methods
+
+"Polling Error from AI Agents." With Neil Gross and Nicholas Jacobs.
+
+## Grants and fellowships
+
+**2026–2027** — Faculty in Residence, Bram Public Policy Lab, Colby College
+
+**2023** — Swedish Research Council (Formas) for the Environment, Land Industries and Community Development ($940,000 USD), with Pontus Strimling (IFFS)
+
+**2018–2019** — Scholars Strategy Network Graduate Fellow
+
+**2016–2024** — Center for Environmental Politics Graduate Fellow, University of Washington
+
+**2015–2016** — Center for Studies in Demography and Ecology Graduate Fellow, University of Washington
+
+**2015** — Harry Bridges Center for Labor Studies Research Grant ($1,000 USD), University of Washington
+
+## Honors
+
+**2023–2024** — Outstanding Graduate Student Instructor, Department of Sociology, University of Washington
+
+**2022–2023** — Herbert Costner Graduate Student Paper Award, Department of Sociology, University of Washington
+
+**2022–2023** — Honors Excellence in Teaching Award, University of Washington
+
+**2020–2021** — Outstanding Graduate Student Instructor, Department of Sociology, University of Washington
+
+**2019** — Passed comprehensive exams with distinction, Department of Sociology, University of Washington
+
+**2019** — Nominated for the university-wide Excellence in Teaching Award, University of Washington
+
+## Selected presentations
+
+**November 2026.** "American Attitudes toward Progressive Taxation." Social Science History Association Annual Meeting, Atlanta.
+
+**September 2026.** "A Principle-Policy Gap in Tax Attitudes?" Colby College, Waterville, ME.
+
+**November 2025.** "Fear of Corruption in the United States." Social Science History Association Annual Meeting, Chicago.
+
+**April 2025.** "Comparing and Explaining the Popularity of 99 Climate Policies." Colby College, Waterville, ME.
+
+**October 2024.** "Explaining Perceptions of Corruption in the United States." Social Science History Association Annual Meeting, Toronto.
+
+**January 2023.** "Centrism and Moderation in American Politics." Institute for Futures Studies, Stockholm, Sweden.
+
+**November 2022.** "Centrism and Moderation in American Politics." Social Science History Association Annual Meeting, Chicago.
+
+**August 2022.** "Centrism and Moderation in American Politics." American Sociological Association Annual Meeting, Political Sociology Section Panel, Los Angeles.
+
+**May 2022.** "What's the Centrist Position on Taxation?" NYU Abu Dhabi.
+
+**November 2021.** "Text Analysis of the Discourse of Centrism." University of Washington, Seattle.
+
+**November 2021.** "Political Institutions and Carbon Taxation." Social Science History Association Annual Meeting, Panel on Carbon Pricing, Philadelphia.
+
+**August 2020.** "Political Institutions and Carbon Taxation." American Sociological Association Annual Meeting, Political Sociology Roundtable, New York.
+
+## Media coverage
+
+**December 13, 2018.** "How Do We Talk Effectively About Climate Change in Washington?" *Washington State Indivisible Podcast*.
+
+**November 27, 2018.** "Lessons for Washington from a Carbon-Tax Autopsy." *Crosscut*.
+
+**November 13, 2018.** "Read My Lips: No New (Carbon) Tax." *The Hill*.
+
+## Teaching
+
+### Colby College — Instructor of record
+
+**SO267 — Introduction to Policy Analysis**
+
+Fall 2024, Fall 2025, Fall 2026
+
+**SO298 — Tax Policy and Society**
+
+Spring 2025, Spring 2026
+
+**SO398 — Public Opinion and Policy**
+
+Spring 2025, Spring 2026
+
+### University of Washington — Instructor of record
+
+**SOC 456 — Political Sociology**
+
+Winter 2019, Winter 2020, Summer 2020, Spring 2021, Summer 2021, Fall 2021, Spring 2022
+
+**SOC 403 — Sociology in Practice**
+
+Spring 2018, Fall 2018, Spring 2019, Fall 2019, Spring 2020, Fall 2020, Spring 2023
+
+**SOC 497 — Sociology Honors Program**
+
+Winter 2021, Winter 2022, Winter 2023, Winter 2024
+
+**SOC 316 — Sociology Theory**
+
+Summer 2019, Summer 2022
+
+**SOC 404 — Civic Internship Practicum**
+
+Winter 2017, Spring 2017
+
+**SOC 301 — Environment, Climate, and Society**
+
+Fall 2022
+
+**SOC 374 — Law and Society**
+
+Summer 2018
+
+**SOC 110 — Survey of Sociology**
+
+Summer 2017
+
+### University of Washington — Teaching assistant
+
+**SOC 110 — Survey of Sociology**
+
+Susan Pitchford: Fall 2014, Fall 2015
+
+Sara Tomczuk: Fall 2017
+
+**SOC 221 — Statistical Concepts and Methods for the Social Sciences**
+
+Kyle Crowder: Spring 2016
+
+**SOC 316 — Introduction to Sociological Theory**
+
+Edgar Kiser: Fall 2016
+
+Steven Pfaff: Winter 2015, Winter 2016
+
+Sarah Quinn: Spring 2015
+
+### Mentoring
+
+**2025–2026** — Reader for Zane Schiffman's Government Honors Thesis, Colby College
+
+**Winter and Spring 2023** — Supervised Gulsima Young as a research assistant, University of Washington
+
+**Fall 2021** — Sociology Department Lead Teaching Assistant, University of Washington
+
+**Winter 2021** — Advised Diego Moss's independent undergraduate research, University of Washington
+
+**Spring 2020** — Advised Hanna Song's independent undergraduate research, University of Washington
+
+**2018–2019** — Advised Kyndal Arkley's undergraduate honors thesis, University of Washington
+
+## Service
+
+### University of Washington, Department of Sociology
+
+- Graduate Admissions Committee, Fall 2019–Winter 2020
+- Liaison to the graduate program coordinator
+- Graduate student coordinator for the department seminar
+
+### Article reviews
+
+- American Journal of Sociology
+- American Journal of Comparative Law
+- Environmental Research Letters
+- Journal of Institutional Economics
+- Journal of Politics
+- PLOS Climate
+- Sociological Perspectives
+- The Journal of Economic History
+
+## Technical skills
+
+### R programming
+
+Proficient in R and packages for:
+
+- Data management and visualization: tidyverse, data.table, ggplot2, lubridate, stringr, forcats, broom, purrr
+- Statistical modeling: lme4, survey, survival, rstan, fixest, marginaleffects
+- Spatial data: tigris, areal, tidygeocoder, sf
+- Data access: gssr, tidycensus
+- Data presentation: sjPlot, flextable, gt, patchwork
+- Webpage and article creation: R Markdown, Shiny, Quarto
+- Text analysis: tidytext, stm, topicmodels
+- Imputation: mice, amelia
+- Version control, project management, and reproducible research with GitHub
+
+### Other software
+
+Stata, SPSS, Excel, SQL
+
+### Statistical methods
+
+Linear, logistic, multivariate, multilevel and mixed-effects models; Bayesian statistics; time series; panel data; principal component analysis; event history analysis; survey data analysis; sentiment analysis; structural topic models; word2vec; RoBERTa; singular value decomposition.
+
+### Data sets
+
+General Social Survey; American National Election Study; Cooperative Election Study; Comparative Politics Dataset; Polity IV Dataset; Comparative Welfare Dataset; U.S. Census decennial data and American Community Survey; Voter Study Group Nationscape Survey; World Values Survey; European Social Survey; Quality of Government Dataset; Penn World Tables; OECD Data; Database on Policy Instruments for the Environment; election data.
+
+### Other experience
+
+Survey and survey experiment design (Google Forms, Qualtrics), ethnographic interviews, and undergraduate research management.
+
+## Affiliations and memberships
+
+**2021–Present** — Social Science History Association
+
+**2020–Present** — Climate Social Science Network
+
+**2019–Present** — Scholars Strategy Network
+
+**2016–Present** — American Sociological Association
+
+**2016–2022** — Carbon Tax Problem Solving Working Group, Comparative Historical Section of the American Sociological Association

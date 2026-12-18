@@ -1,0 +1,129 @@
+---
+title: "Publications"
+---
+
+A complete list of my publications is also available on [Google Scholar](https://scholar.google.com/citations?user=Iuq3PeUAAAAJ&hl=en).
+
+## Journal articles
+
+::: {.publication}
+[2026]{.pub-year}
+
+::: {.pub-details}
+[The Political Culture of Taxation](https://doi.org/10.1093/psquar/qqag032){.pub-title}
+
+**Steven M. Karceski**, Steven Pfaff
+
+*Political Science Quarterly*
+:::
+:::
+
+::: {.publication}
+[2026]{.pub-year}
+
+::: {.pub-details}
+[Disinformation Claims and Public Opinion: Evidence from a Survey Experiment in Georgia](https://doi.org/10.1080/17457289.2025.2505716){.pub-title}
+
+Scott Radnitz, **Steven M. Karceski**, Yuan Hsiao
+
+*Journal of Elections, Public Opinion and Parties*, 36(3): 557–578
+:::
+:::
+
+::: {.publication}
+[2022]{.pub-year}
+
+::: {.pub-details}
+[Efforts to Tax Carbon in Washington State](https://doi.org/10.1371/journal.pclm.0000076){.pub-title}
+
+**Steven M. Karceski**
+
+*PLOS Climate*, 1(10): e0000076
+:::
+:::
+
+::: {.publication}
+[2020]{.pub-year}
+
+::: {.pub-details}
+[Did TV Ads Funded by Fossil Fuel Industry Defeat the Washington Carbon Tax?](https://doi.org/10.1007/s10584-019-02626-z){.pub-title}
+
+**Steven M. Karceski**, Nives Dolšak, Aseem Prakash, Travis N. Ridout
+
+*Climatic Change*, 158(3): 301–307
+:::
+:::
+
+::: {.publication}
+[2020]{.pub-year}
+
+::: {.pub-details}
+[Is There a Limit to the Size of the State? The Scope Conditions of Wagner's Law](https://www.cambridge.org/core/journals/journal-of-institutional-economics/article/abs/is-there-a-limit-to-the-size-of-the-state-the-scope-conditions-of-wagners-law/8A19AD4689B6214915ABCCF71BB25571){.pub-title}
+
+**Steven M. Karceski**, Edgar Kiser
+
+*Journal of Institutional Economics*, 16(2): 217–232
+:::
+:::
+
+::: {.publication}
+[2017]{.pub-year}
+
+::: {.pub-details}
+[Political Economy of Taxation](https://doi.org/10.1146/annurev-polisci-052615-025442){.pub-title}
+
+Edgar Kiser, **Steven M. Karceski**
+
+*Annual Review of Political Science*, 20: 75–92
+:::
+:::
+
+::: {.publication}
+[2017]{.pub-year}
+
+::: {.pub-details}
+[The Effects of Air Pollution on Individual Psychological Distress](https://doi.org/10.1016/j.healthplace.2017.09.006){.pub-title}
+
+Victoria Sass, Nicole Kravitz-Wirtz, **Steven M. Karceski**, Anjum Hajat, Kyle Crowder, David Takeuchi
+
+*Health & Place*, 48: 72–79
+:::
+:::
+
+## Book chapters and other publications
+
+::: {.publication}
+[Forthcoming]{.pub-year}
+
+::: {.pub-details}
+[Indirect Taxation, the Welfare State, and the Political Economy of Carbon Taxation]{.pub-title}
+
+**Steven M. Karceski**
+
+In *Research Agenda for the Political Sociology of Welfare*, edited by Maureen Eger. Edward Elgar.
+:::
+:::
+
+::: {.publication}
+[2021]{.pub-year}
+
+::: {.pub-details}
+[Taxation and the Quality of Government](https://academic.oup.com/edited-volume/33431/chapter-abstract/290589343){.pub-title}
+
+**Steven M. Karceski**, Edgar Kiser
+
+In *The Oxford Handbook of Quality of Government*, edited by Bo Rothstein. Oxford University Press.
+:::
+:::
+
+::: {.publication}
+[2018]{.pub-year}
+
+::: {.pub-details}
+[Emerging Trends in the Political Economy of Taxation](https://doi.org/10.1002/9781118900772.etrds0446){.pub-title}
+
+Edgar Kiser, **Steven M. Karceski**
+
+*Emerging Trends in the Social and Behavioral Sciences*, 1–13
+:::
+:::

@@ -1,0 +1,41 @@
+---
+title: "Research"
+---
+
+My research examines the relationship between politics, public opinion, and public policy. I am particularly interested in how political institutions shape public policy, how people evaluate policies and government institutions, and how public opinion varies across social and political groups.
+
+## Fiscal sociology and political economy
+
+My research in fiscal sociology examines the politics of taxation, the development of tax systems, and public attitudes toward taxation and redistribution.
+
+### Current projects
+
+- The principle-policy gap and progressive taxation in the United States
+- Mobility and state-level taxation (with Nicholas Jacobs)
+
+## Political sociology and public opinion
+
+My research in political sociology examines how people understand and evaluate politics, political institutions, and the exercise of government authority.
+
+### Current projects
+
+- Fear of corruption in the United States (with Steven Pfaff)
+- How graduated citizenship and situational determinants shape the American public's evaluations of ICE encounters (with Luis Tenorio and Pauline White-Meeusen)
+- Mapping the political center
+
+## Environmental sociology and climate politics
+
+My research on climate politics examines the political economy of environmental policy, the politics of carbon taxation, and the factors that shape public support for climate policies.
+
+### Current projects
+
+- Comparing and explaining the popularity of 99 climate policies (with Pontus Strimling, Malcolm Fairbrother, and Kimmo Eriksson)
+- Fair, effective, and affordable: a recipe for globally popular climate policy (with Pontus Strimling, Malcolm Fairbrother, and Kimmo Eriksson)
+
+## Survey methodology
+
+My methodological research examines the measurement of public opinion and the implications of emerging technologies for survey research.
+
+### Current projects
+
+- Polling error from AI agents (with Neil Gross and Nicholas Jacobs)

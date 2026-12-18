@@ -21,11 +21,11 @@ page-layout: full
 
 ::: {.home-bio}
 
-I am a Postdoctoral Fellow of Public Policy in the Department of Sociology at Colby College. I am also a research affiliate at the Institute for Futures Studies in Stockholm, Sweden, and with the Chapman University Survey of American Fears. I received my PhD in Sociology from the University of Washington, where I also completed a concentration in social statistics.
+I am the Postdoctoral Fellow of Public Policy in the Department of Sociology at Colby College. I am also a research affiliate at the Institute for Futures Studies in Stockholm, Sweden, and with the Chapman University Survey of American Fears. I received my PhD in Sociology from the University of Washington, with a concentration in social statistics.
 
-My research is broadly concerned with the relationship between politics, public opinion, and public policy. Much of my work focuses on the political economy of taxation, public attitudes toward taxation and redistribution, and the politics of climate change. My other research examines Americans' perceptions of corruption, the nature of the political center in American politics, and public evaluations of government institutions and their actions.
+My research examines the relationship between politics, public opinion, and public policy. Much of my work focuses on the political economy of taxation, particularly the politics of tax policy and how people think about taxation and redistribution. I also study the politics of climate policy. Other areas of my research include Americans' perceptions of political corruption, who constitutes the political center in the United States, and how people evaluate government institutions and their actions.
 
-Methodologically, my research draws on survey data, survey experiments, and comparative historical analysis. I also have an interest in survey methodology and the implications of emerging technologies for public opinion research.
+My research is primarily quantitative, and much of my work involves the analysis of survey data and the design and analysis of survey experiments. I am also interested in survey methodology and how new technologies might change the way we conduct public opinion research.
 
 :::
 

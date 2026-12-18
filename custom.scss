@@ -369,3 +369,7 @@ main.content {
     margin: 0;
   }
 }
+
+img[src$="portrait.jpg"] {
+  filter: grayscale(100%);
+}
